@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi there, I'm Jatin Rathore 👋
 
-<!--
-**jatinrathore24/jatinrathore24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+📊 Aspiring Data Analyst | Excel • SQL • Power BI • Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an entry-level Data Analyst based in Delhi, India, passionate about data cleaning, exploratory data analysis, and building interactive dashboards that help businesses make data-driven decisions.
+
+🛠️ Technical Skills
+
+• Spreadsheets: MS Excel (Pivot Tables, XLOOKUP, Power Query, Dynamic Dashboards, Slicers)
+• Data Visualization: Power BI, Excel Charts
+• Databases & Querying: SQL (Joins, Aggregations, Subqueries, CTEs)
+• Programming: Python (Pandas, NumPy, Matplotlib)
+
+📌 Featured Projects
+
+• Zepto Sales Analysis Dashboard (MS Excel): An interactive dashboard analyzing sales trends, category performance, and order KPIs.
+
+📫 Connect With Me
+
+• LinkedIn: Jatin Rathore
+• Location: Delhi, India
